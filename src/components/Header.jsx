@@ -9,7 +9,7 @@ export default function Header({ path }) {
       <div className="wrap nav-row">
         <Logo />
         <nav id="nav" className={menuOpen ? 'nav-links open' : 'nav-links'} onClick={() => setMenuOpen(false)}>
-          {nav.map(([label, href]) => (
+          {[['Home', '/'], ...nav].map(([label, href]) => (
             <a key={href} href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>
           ))}
           <a href="/contact" className="btn btn-primary">Book a consultation</a>

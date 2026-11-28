@@ -12,18 +12,44 @@ export const nav = [
 ]
 
 // Ways to reach us: shown as cards on the Contact us page and as round icons in the footer.
-// The three social links are PLACEHOLDERS (guessed addresses): replace them with your real profile links.
 export const contact = {
   email: 'info@forthzen.com',
   // [icon name in components/Icon.jsx, label, text shown on the card, link]
   channels: [
     ['mail', 'Email', 'info@forthzen.com', 'mailto:info@forthzen.com'],
-    ['linkedin', 'LinkedIn', 'FORTHZEN', 'https://www.linkedin.com/company/forthzen'],
-    ['facebook', 'Facebook', 'FORTHZEN', 'https://www.facebook.com/forthzen'],
-    ['instagram', 'Instagram', '@forthzen', 'https://www.instagram.com/forthzen'],
+    ['linkedin', 'LinkedIn', 'FORTHZEN Technology', 'https://www.linkedin.com/in/forthzen-technology-797557452/'],
+    ['facebook', 'Facebook', 'FORTHZEN Technology', 'https://www.facebook.com/share/1AfK1npbry/'],
+    ['instagram', 'Instagram', '@forthzentechnology', 'https://www.instagram.com/forthzentechnology'],
   ],
   // Short reassurances listed under the cards
   promises: ['Reply in one working day', 'Talk to an engineer', 'No obligation'],
+}
+
+// Digital business cards, one page each at /connect/<id> (pages/Connect.jsx).
+// "Save contact" downloads these details as a contact file the phone adds to its contacts.
+// `role` and `email` are optional: leave one '' and it is left off the card and the contact.
+export const cards = {
+  1: {
+    name: 'Apil Thapa',
+    role: '',
+    phone: '+977 9867004146',
+    email: 'apil@forthzen.com',
+    linkedin: 'https://www.linkedin.com/in/apil-thapa-3114a3255/',
+  },
+  2: {
+    name: 'Saroj Timsina',
+    role: '',
+    phone: '+977 9842597261',
+    email: 'saroj@forthzen.com',
+    linkedin: 'https://www.linkedin.com/in/saroj-timsina/',
+  },
+  3: {
+    name: 'Miraj Deep Bhandari',
+    role: '',
+    phone: '+977 9844341574',
+    email: 'miraj@forthzen.com',
+    linkedin: 'https://www.linkedin.com/in/miraj-deep-bhandari-624bb0263/',
+  },
 }
 
 // "What you get" strip under the home page hero

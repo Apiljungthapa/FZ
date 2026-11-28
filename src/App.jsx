@@ -12,6 +12,8 @@ import Careers from './pages/Careers.jsx'
 import Admin from './pages/Admin.jsx'
 import AdminReset from './pages/AdminReset.jsx'
 import NotFound from './pages/NotFound.jsx'
+import Connect from './pages/Connect.jsx'
+import { cards } from './data/content.js'
 
 const pages = {
   '/': [Home, ''],
@@ -29,8 +31,13 @@ const here = () => location.pathname.replace(/\/+$/, '') || '/'
 
 export default function App() {
   const [path, setPath] = useState(here)
-  const [Page, title] = pages[path] || [NotFound, 'Page not found']
-  const admin = path.startsWith('/admin') 
+  // /connect/<id> is a business card page; it has no menu bar or footer, like the admin screens.
+  const cardId = path.match(/^\/connect\/([^/]+)$/)?.[1]
+  const card = cardId && cards[cardId]
+  const [Page, title] = card
+    ? [Connect, card.name]
+    : pages[path] || [NotFound, 'Page not found']
+  const admin = path.startsWith('/admin') || Boolean(card)
 
   useEffect(() => {
     const sync = () => setPath(here())
@@ -68,7 +75,7 @@ export default function App() {
     <>
       {!admin && <Header path={path} />}
       <main tabIndex={-1}>
-        <Page />
+        <Page id={cardId} />
       </main>
       {!admin && <Footer />}
     </>

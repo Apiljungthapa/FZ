@@ -19,7 +19,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow">AI · Software · IT services · Finance consulting</p>
             <h1>
-              Solutions that <span className="grad">drive Business.</span>
+              Innovation that <span className="grad">drives Business.</span>
             </h1>
             <p className="lede">
               FORTHZEN designs, builds and runs software, AI and cloud systems for growing
